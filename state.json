@@ -2,10 +2,11 @@
   "sent_urls_today": [
     "https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371",
     "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
-    "https://www.investing.com/news/stock-market-news/the-clock-is-ticking-cyber-monday-is-your-last-chance-to-get-60-off-investingpro-5054315"
+    "https://www.investing.com/news/stock-market-news/the-clock-is-ticking-cyber-monday-is-your-last-chance-to-get-60-off-investingpro-5054315",
+    "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8"
   ],
   "sent_date": "2026-11-29",
-  "next_run_at": "2026-11-29T17:43:32.671897+09:00",
-  "total_sent_count": 523,
-  "last_interval_minutes": 179
+  "next_run_at": "2026-11-30T01:53:01.273664+09:00",
+  "total_sent_count": 524,
+  "last_interval_minutes": 139
 }
