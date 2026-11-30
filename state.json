@@ -1,9 +1,10 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054715"
+    "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054715",
+    "https://www.investing.com/news/stock-market-news/aipicked-stock-up-28-in-a-month-new-propicks-ai-lists-arrive-tuesday-5054813"
   ],
   "sent_date": "2026-11-30",
-  "next_run_at": "2026-11-30T09:05:39.961244+09:00",
-  "total_sent_count": 525,
-  "last_interval_minutes": 130
+  "next_run_at": "2026-11-30T14:45:24.075360+09:00",
+  "total_sent_count": 526,
+  "last_interval_minutes": 165
 }
