@@ -1,9 +1,9 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/faa-says-airbus-a220s-cannot-take-off-in-freezing-fog-5057030"
+    "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948"
   ],
-  "sent_date": "2026-12-01",
-  "next_run_at": "2026-12-01T15:11:24.852582+09:00",
-  "total_sent_count": 528,
-  "last_interval_minutes": 159
+  "sent_date": "2026-12-02",
+  "next_run_at": "2026-12-02T09:10:55.546313+09:00",
+  "total_sent_count": 529,
+  "last_interval_minutes": 134
 }
