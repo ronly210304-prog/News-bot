@@ -1,9 +1,9 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-070-5062159"
+    "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469"
   ],
-  "sent_date": "2026-12-03",
-  "next_run_at": "2026-12-03T04:24:40.394591+09:00",
-  "total_sent_count": 530,
-  "last_interval_minutes": 137
+  "sent_date": "2026-12-04",
+  "next_run_at": "2026-12-04T06:03:20.010204+09:00",
+  "total_sent_count": 531,
+  "last_interval_minutes": 125
 }
