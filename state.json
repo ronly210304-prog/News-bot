@@ -1,9 +1,9 @@
 {
   "sent_urls_today": [
-    "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469"
+    "https://www.investing.com/news/stock-market-news/why-is-genmab-stock-tumbling-today-93CH-5067847"
   ],
-  "sent_date": "2026-12-04",
-  "next_run_at": "2026-12-04T06:03:20.010204+09:00",
-  "total_sent_count": 531,
-  "last_interval_minutes": 125
+  "sent_date": "2026-12-05",
+  "next_run_at": "2026-12-05T06:08:16.215510+09:00",
+  "total_sent_count": 532,
+  "last_interval_minutes": 159
 }
