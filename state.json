@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.investing.com/news/stock-market-news/why-is-genmab-stock-tumbling-today-93CH-5067847",
-    "https://www.investing.com/news/stock-market-news/why-bhp-is-investing-in-copper-smelting-as-the-west-retreats-5068421"
+    "https://www.investing.com/news/stock-market-news/why-bhp-is-investing-in-copper-smelting-as-the-west-retreats-5068421",
+    "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464"
   ],
   "sent_date": "2026-12-05",
-  "next_run_at": "2026-12-05T13:01:25.949408+09:00",
-  "total_sent_count": 533,
-  "last_interval_minutes": 170
+  "next_run_at": "2026-12-05T20:08:03.175064+09:00",
+  "total_sent_count": 534,
+  "last_interval_minutes": 129
 }
