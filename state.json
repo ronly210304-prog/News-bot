@@ -2,10 +2,11 @@
   "sent_urls_today": [
     "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35",
     "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
-    "https://www.investing.com/news/stock-market-news/is-the-tech-selloff-creating-buying-opportunities-ubs-highlights-key-risks-5069398"
+    "https://www.investing.com/news/stock-market-news/is-the-tech-selloff-creating-buying-opportunities-ubs-highlights-key-risks-5069398",
+    "https://www.investing.com/news/stock-market-news/huge-car-bomb-was-used-in-pakistangold-mine-attack-regional-minister-says-5069626"
   ],
   "sent_date": "2026-12-06",
-  "next_run_at": "2026-12-06T15:22:32.170163+09:00",
-  "total_sent_count": 537,
-  "last_interval_minutes": 134
+  "next_run_at": "2026-12-07T00:47:05.701098+09:00",
+  "total_sent_count": 538,
+  "last_interval_minutes": 147
 }
