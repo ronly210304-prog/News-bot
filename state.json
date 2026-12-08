@@ -1,11 +1,9 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681",
-    "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5",
-    "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74"
+    "https://www.investing.com/news/stock-market-news/citi-favours-china-machine-vision-robotics-stocks-as-physical-ai-gains-traction-5072292"
   ],
-  "sent_date": "2026-12-07",
-  "next_run_at": "2026-12-07T23:07:05.514608+09:00",
-  "total_sent_count": 541,
-  "last_interval_minutes": 120
+  "sent_date": "2026-12-08",
+  "next_run_at": "2026-12-08T13:05:08.429040+09:00",
+  "total_sent_count": 542,
+  "last_interval_minutes": 131
 }
