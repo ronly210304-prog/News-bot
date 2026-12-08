@@ -1,9 +1,10 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/citi-favours-china-machine-vision-robotics-stocks-as-physical-ai-gains-traction-5072292"
+    "https://www.investing.com/news/stock-market-news/citi-favours-china-machine-vision-robotics-stocks-as-physical-ai-gains-traction-5072292",
+    "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69"
   ],
   "sent_date": "2026-12-08",
-  "next_run_at": "2026-12-08T13:05:08.429040+09:00",
-  "total_sent_count": 542,
-  "last_interval_minutes": 131
+  "next_run_at": "2026-12-09T00:23:04.156493+09:00",
+  "total_sent_count": 543,
+  "last_interval_minutes": 175
 }
