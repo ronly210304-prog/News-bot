@@ -1,10 +1,9 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/gamestop-exits-bitcoin-position-with-3287-mln-sale-in-q3-5075039",
-    "https://www.investing.com/news/stock-market-news/kkr-blackstone-lead-race-to-become-tepcos-strategic-partner--reuters-5075542"
+    "https://www.investing.com/news/stock-market-news/chinese-brands-take-aim-at-australias-beloved-ute-trucks-5077660"
   ],
-  "sent_date": "2026-12-09",
-  "next_run_at": "2026-12-09T19:29:20.094485+09:00",
-  "total_sent_count": 545,
-  "last_interval_minutes": 153
+  "sent_date": "2026-12-10",
+  "next_run_at": "2026-12-10T10:52:37.118603+09:00",
+  "total_sent_count": 546,
+  "last_interval_minutes": 179
 }
