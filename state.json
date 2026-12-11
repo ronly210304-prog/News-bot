@@ -1,9 +1,9 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/chinese-brands-take-aim-at-australias-beloved-ute-trucks-5077660"
+    "https://www.investing.com/news/stock-market-news/fate-of-us-chinese-car-ban-remains-in-doubt-despite-house-vote-5080683"
   ],
-  "sent_date": "2026-12-10",
-  "next_run_at": "2026-12-10T10:52:37.118603+09:00",
-  "total_sent_count": 546,
-  "last_interval_minutes": 179
+  "sent_date": "2026-12-11",
+  "next_run_at": "2026-12-11T15:17:09.202084+09:00",
+  "total_sent_count": 547,
+  "last_interval_minutes": 139
 }
