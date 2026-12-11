@@ -1,9 +1,9 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/fate-of-us-chinese-car-ban-remains-in-doubt-despite-house-vote-5080683"
+    "https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581"
   ],
-  "sent_date": "2026-12-11",
-  "next_run_at": "2026-12-11T15:17:09.202084+09:00",
-  "total_sent_count": 547,
-  "last_interval_minutes": 139
+  "sent_date": "2026-12-12",
+  "next_run_at": "2026-12-12T08:16:28.549896+09:00",
+  "total_sent_count": 548,
+  "last_interval_minutes": 174
 }
