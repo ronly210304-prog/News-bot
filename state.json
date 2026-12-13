@@ -1,9 +1,9 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753"
+    "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b"
   ],
-  "sent_date": "2026-12-13",
-  "next_run_at": "2026-12-13T14:17:03.130618+09:00",
-  "total_sent_count": 549,
-  "last_interval_minutes": 179
+  "sent_date": "2026-12-14",
+  "next_run_at": "2026-12-14T04:08:38.798316+09:00",
+  "total_sent_count": 550,
+  "last_interval_minutes": 172
 }
