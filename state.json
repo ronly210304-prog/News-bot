@@ -1,9 +1,9 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581"
+    "https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753"
   ],
-  "sent_date": "2026-12-12",
-  "next_run_at": "2026-12-12T08:16:28.549896+09:00",
-  "total_sent_count": 548,
-  "last_interval_minutes": 174
+  "sent_date": "2026-12-13",
+  "next_run_at": "2026-12-13T14:17:03.130618+09:00",
+  "total_sent_count": 549,
+  "last_interval_minutes": 179
 }
