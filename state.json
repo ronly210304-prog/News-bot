@@ -1,9 +1,6 @@
 {
-  "sent_urls_today": [
-    "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b",
-    "https://www.investing.com/news/stock-market-news/instagram-whatsapp-other-meta-products-down-for-thousands-of-us-users-downdetector-shows-5084363"
-  ],
-  "sent_date": "2026-12-14",
+  "sent_urls_today": [],
+  "sent_date": "2026-12-15",
   "next_run_at": "2026-12-14T17:41:56.898500+09:00",
   "total_sent_count": 551,
   "last_interval_minutes": 127
