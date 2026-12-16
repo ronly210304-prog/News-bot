@@ -1,7 +1,9 @@
 {
-  "sent_urls_today": [],
-  "sent_date": "2026-12-16",
-  "next_run_at": "2026-12-14T17:41:56.898500+09:00",
-  "total_sent_count": 551,
-  "last_interval_minutes": 127
+  "sent_urls_today": [
+    "https://www.investing.com/news/stock-market-news/why-is-flex-stock-surging-today-93CH-5090781"
+  ],
+  "sent_date": "2026-12-17",
+  "next_run_at": "2026-12-17T07:21:16.597821+09:00",
+  "total_sent_count": 552,
+  "last_interval_minutes": 159
 }
