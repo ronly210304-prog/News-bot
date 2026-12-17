@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.investing.com/news/stock-market-news/why-is-flex-stock-surging-today-93CH-5090781",
-    "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367"
+    "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367",
+    "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-293-5091749"
   ],
   "sent_date": "2026-12-17",
-  "next_run_at": "2026-12-17T12:19:03.506361+09:00",
-  "total_sent_count": 553,
-  "last_interval_minutes": 136
+  "next_run_at": "2026-12-17T18:52:47.781670+09:00",
+  "total_sent_count": 554,
+  "last_interval_minutes": 161
 }
