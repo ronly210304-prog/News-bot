@@ -1,12 +1,6 @@
 {
-  "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157",
-    "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e",
-    "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b",
-    "https://www.investing.com/news/stock-market-news/vietjet-settles-lessor-dispute-clearing-way-for-airbus-boeing-deliveries-sources-say-5094367",
-    "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053"
-  ],
-  "sent_date": "2026-12-18",
+  "sent_urls_today": [],
+  "sent_date": "2026-12-19",
   "next_run_at": "2026-12-19T01:14:19.358656+09:00",
   "total_sent_count": 559,
   "last_interval_minutes": 125
