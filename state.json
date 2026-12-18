@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157",
-    "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e"
+    "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e",
+    "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b"
   ],
   "sent_date": "2026-12-18",
-  "next_run_at": "2026-12-18T10:40:45.997516+09:00",
-  "total_sent_count": 556,
-  "last_interval_minutes": 174
+  "next_run_at": "2026-12-18T13:50:20.336136+09:00",
+  "total_sent_count": 557,
+  "last_interval_minutes": 180
 }
