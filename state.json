@@ -1,7 +1,9 @@
 {
-  "sent_urls_today": [],
+  "sent_urls_today": [
+    "https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015"
+  ],
   "sent_date": "2026-12-19",
-  "next_run_at": "2026-12-19T01:14:19.358656+09:00",
-  "total_sent_count": 559,
-  "last_interval_minutes": 125
+  "next_run_at": "2026-12-19T12:41:22.856516+09:00",
+  "total_sent_count": 560,
+  "last_interval_minutes": 121
 }
