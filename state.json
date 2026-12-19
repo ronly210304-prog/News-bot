@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
-    "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b"
+    "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b",
+    "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef"
   ],
   "sent_date": "2026-12-20",
-  "next_run_at": "2026-12-20T07:24:19.313576+09:00",
-  "total_sent_count": 564,
-  "last_interval_minutes": 121
+  "next_run_at": "2026-12-20T11:12:47.487718+09:00",
+  "total_sent_count": 565,
+  "last_interval_minutes": 179
 }
