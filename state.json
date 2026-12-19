@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015",
-    "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077"
+    "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
+    "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741"
   ],
   "sent_date": "2026-12-19",
-  "next_run_at": "2026-12-19T18:25:52.027413+09:00",
-  "total_sent_count": 561,
-  "last_interval_minutes": 149
+  "next_run_at": "2026-12-20T00:46:12.590487+09:00",
+  "total_sent_count": 562,
+  "last_interval_minutes": 174
 }
