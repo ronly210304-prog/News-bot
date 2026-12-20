@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053",
-    "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+    "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+    "https://www.investing.com/news/stock-market-news/openai-halts-experimental-ai-model-after-agents-develop-their-own-goals-5097322"
   ],
   "sent_date": "2026-12-21",
-  "next_run_at": "2026-12-21T07:52:07.142259+09:00",
-  "total_sent_count": 569,
-  "last_interval_minutes": 122
+  "next_run_at": "2026-12-21T11:17:31.221045+09:00",
+  "total_sent_count": 570,
+  "last_interval_minutes": 138
 }
