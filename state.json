@@ -1,9 +1,10 @@
 {
   "sent_urls_today": [
-    "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb"
+    "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb",
+    "https://www.investing.com/news/stock-market-news/astrazeneca-lupus-drug-meets-trial-goal-cancer-drug-program-scrapped-5099617"
   ],
   "sent_date": "2026-12-22",
-  "next_run_at": "2026-12-22T08:02:33.766756+09:00",
-  "total_sent_count": 573,
-  "last_interval_minutes": 161
+  "next_run_at": "2026-12-22T20:01:27.542019+09:00",
+  "total_sent_count": 574,
+  "last_interval_minutes": 127
 }
