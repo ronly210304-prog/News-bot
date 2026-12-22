@@ -1,9 +1,10 @@
 {
   "sent_urls_today": [
-    "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088"
+    "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088",
+    "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd"
   ],
   "sent_date": "2026-12-23",
-  "next_run_at": "2026-12-23T03:54:48.730538+09:00",
-  "total_sent_count": 575,
+  "next_run_at": "2026-12-23T09:14:07.344352+09:00",
+  "total_sent_count": 576,
   "last_interval_minutes": 158
 }
