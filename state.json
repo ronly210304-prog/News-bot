@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088",
-    "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd"
+    "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd",
+    "https://www.investing.com/news/stock-market-news/analysisaltrias-imperial-brands-gamble-offers-global-reach-but-not-without-risks-5100580"
   ],
   "sent_date": "2026-12-23",
-  "next_run_at": "2026-12-23T09:14:07.344352+09:00",
-  "total_sent_count": 576,
-  "last_interval_minutes": 158
+  "next_run_at": "2026-12-23T13:03:22.007538+09:00",
+  "total_sent_count": 577,
+  "last_interval_minutes": 139
 }
