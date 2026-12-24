@@ -1,13 +1,9 @@
 {
   "sent_urls_today": [
-    "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235",
-    "https://www.investing.com/news/stock-market-news/enph-vs-sedg-pairs-trade-fundamentals-and-spread-analysis-93CH-5102843",
-    "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a",
-    "https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
-    "https://www.investing.com/news/stock-market-news/ai-rivals-tap-frontier-model-forum-for-incidentreporting-framework--report-5103893"
+    "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
   ],
-  "sent_date": "2026-12-24",
-  "next_run_at": "2026-12-25T01:44:15.551571+09:00",
-  "total_sent_count": 582,
-  "last_interval_minutes": 127
+  "sent_date": "2026-12-25",
+  "next_run_at": "2026-12-25T07:47:04.782951+09:00",
+  "total_sent_count": 583,
+  "last_interval_minutes": 126
 }
