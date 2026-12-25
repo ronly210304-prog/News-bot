@@ -1,9 +1,10 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+    "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+    "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042"
   ],
   "sent_date": "2026-12-25",
-  "next_run_at": "2026-12-25T07:47:04.782951+09:00",
-  "total_sent_count": 583,
-  "last_interval_minutes": 126
+  "next_run_at": "2026-12-25T11:32:27.945747+09:00",
+  "total_sent_count": 584,
+  "last_interval_minutes": 139
 }
