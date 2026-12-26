@@ -1,12 +1,9 @@
 {
   "sent_urls_today": [
-    "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd",
-    "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
-    "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
-    "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136"
+    "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155"
   ],
-  "sent_date": "2026-12-26",
-  "next_run_at": "2026-12-26T21:04:42.603897+09:00",
-  "total_sent_count": 590,
-  "last_interval_minutes": 137
+  "sent_date": "2026-12-27",
+  "next_run_at": "2026-12-27T03:03:11.049956+09:00",
+  "total_sent_count": 591,
+  "last_interval_minutes": 126
 }
