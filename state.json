@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd",
-    "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120"
+    "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+    "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127"
   ],
   "sent_date": "2026-12-26",
-  "next_run_at": "2026-12-26T11:18:19.953586+09:00",
-  "total_sent_count": 588,
-  "last_interval_minutes": 173
+  "next_run_at": "2026-12-26T14:29:46.692888+09:00",
+  "total_sent_count": 589,
+  "last_interval_minutes": 139
 }
