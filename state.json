@@ -1,9 +1,10 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155"
+    "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
+    "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a"
   ],
   "sent_date": "2026-12-27",
-  "next_run_at": "2026-12-27T03:03:11.049956+09:00",
-  "total_sent_count": 591,
-  "last_interval_minutes": 126
+  "next_run_at": "2026-12-27T07:07:18.969577+09:00",
+  "total_sent_count": 592,
+  "last_interval_minutes": 138
 }
