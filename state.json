@@ -1,9 +1,10 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199"
+    "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
+    "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39"
   ],
   "sent_date": "2026-12-28",
-  "next_run_at": "2026-12-28T04:00:15.611607+09:00",
-  "total_sent_count": 595,
-  "last_interval_minutes": 156
+  "next_run_at": "2026-12-28T08:15:34.708021+09:00",
+  "total_sent_count": 596,
+  "last_interval_minutes": 146
 }
