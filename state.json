@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
-    "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a"
+    "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a",
+    "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172"
   ],
   "sent_date": "2026-12-27",
-  "next_run_at": "2026-12-27T07:07:18.969577+09:00",
-  "total_sent_count": 592,
-  "last_interval_minutes": 138
+  "next_run_at": "2026-12-27T14:12:03.942208+09:00",
+  "total_sent_count": 593,
+  "last_interval_minutes": 161
 }
