@@ -1,7 +1,9 @@
 {
-  "sent_urls_today": [],
+  "sent_urls_today": [
+    "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907"
+  ],
   "sent_date": "2026-12-30",
-  "next_run_at": "2026-12-29T19:59:06.815406+09:00",
-  "total_sent_count": 601,
-  "last_interval_minutes": 149
+  "next_run_at": "2026-12-30T09:36:14.734625+09:00",
+  "total_sent_count": 602,
+  "last_interval_minutes": 131
 }
