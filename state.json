@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907",
-    "https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007"
+    "https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007",
+    "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121"
   ],
   "sent_date": "2026-12-30",
-  "next_run_at": "2026-12-30T14:16:01.945539+09:00",
-  "total_sent_count": 603,
-  "last_interval_minutes": 145
+  "next_run_at": "2026-12-30T21:27:19.237135+09:00",
+  "total_sent_count": 604,
+  "last_interval_minutes": 147
 }
