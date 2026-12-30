@@ -1,9 +1,10 @@
 {
   "sent_urls_today": [
-    "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907"
+    "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907",
+    "https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007"
   ],
   "sent_date": "2026-12-30",
-  "next_run_at": "2026-12-30T09:36:14.734625+09:00",
-  "total_sent_count": 602,
-  "last_interval_minutes": 131
+  "next_run_at": "2026-12-30T14:16:01.945539+09:00",
+  "total_sent_count": 603,
+  "last_interval_minutes": 145
 }
