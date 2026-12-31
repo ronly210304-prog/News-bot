@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
-    "https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714"
+    "https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714",
+    "https://www.investing.com/news/stock-market-news/chinese-display-chip-designer-chipone-seeks-750-million-in-shanghai-ipo-5108559"
   ],
   "sent_date": "2026-12-31",
-  "next_run_at": "2026-12-31T14:34:18.731765+09:00",
-  "total_sent_count": 606,
-  "last_interval_minutes": 142
+  "next_run_at": "2026-12-31T22:30:40.610614+09:00",
+  "total_sent_count": 607,
+  "last_interval_minutes": 168
 }
