@@ -1,10 +1,11 @@
 {
   "sent_urls_today": [
     "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86",
-    "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb"
+    "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb",
+    "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633"
   ],
   "sent_date": "2027-01-01",
-  "next_run_at": "2027-01-01T10:45:55.433933+09:00",
-  "total_sent_count": 609,
-  "last_interval_minutes": 127
+  "next_run_at": "2027-01-01T15:47:57.918506+09:00",
+  "total_sent_count": 610,
+  "last_interval_minutes": 173
 }
