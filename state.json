@@ -1,9 +1,10 @@
 {
   "sent_urls_today": [
-    "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457"
+    "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457",
+    "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725"
   ],
   "sent_date": "2027-01-02",
-  "next_run_at": "2027-01-02T06:27:54.740605+09:00",
-  "total_sent_count": 612,
+  "next_run_at": "2027-01-02T11:58:27.170928+09:00",
+  "total_sent_count": 613,
   "last_interval_minutes": 139
 }
