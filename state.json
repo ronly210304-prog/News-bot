@@ -2,10 +2,11 @@
   "sent_urls_today": [
     "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457",
     "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
-    "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67"
+    "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67",
+    "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3"
   ],
   "sent_date": "2027-01-02",
-  "next_run_at": "2027-01-02T18:53:32.663523+09:00",
-  "total_sent_count": 614,
-  "last_interval_minutes": 168
+  "next_run_at": "2027-01-03T01:34:21.406768+09:00",
+  "total_sent_count": 615,
+  "last_interval_minutes": 129
 }
